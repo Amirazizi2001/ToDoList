@@ -1,0 +1,6 @@
+@OnlineLawyer_HostAddress = http://localhost:5282
+
+GET {{OnlineLawyer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

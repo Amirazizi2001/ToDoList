@@ -1,0 +1,16 @@
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.AssemblyInfo.cs
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\bin\Debug\net8.0\OnlineLawyer.Application.deps.json
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\bin\Debug\net8.0\OnlineLawyer.Application.dll
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\bin\Debug\net8.0\OnlineLawyer.Application.pdb
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\bin\Debug\net8.0\OnlineLawyer.Domain.dll
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\bin\Debug\net8.0\OnlineLawyer.Domain.pdb
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLa.6587A066.Up2Date
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.dll
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\refint\OnlineLawyer.Application.dll
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.pdb
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\ref\OnlineLawyer.Application.dll
+C:\Users\pc\Desktop\OnlineLawyer\OnlineLawyer\OnlineLawyer.Application\obj\Debug\net8.0\OnlineLawyer.Application.sourcelink.json

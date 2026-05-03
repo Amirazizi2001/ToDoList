@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OnlineLawyer.Domain/1.0.0": {
+        "runtime": {
+          "OnlineLawyer.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OnlineLawyer.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
